@@ -1,0 +1,6 @@
+{
+  "name": "GlobalBeat",
+  "description": "A real-time music sharing and broadcasting platform. Upload original tracks, synthesize electronic hits, simulate global listeners in live streams, and analyze algorithmic trends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
